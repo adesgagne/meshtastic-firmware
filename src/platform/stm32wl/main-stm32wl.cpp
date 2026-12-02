@@ -8,7 +8,7 @@
 #include <Throttle.h>
 #include <cstring>
 #include <stdarg.h>
-#include <stm32wle5xx.h>
+#include <stm32wlxx.h>
 #include <stm32wlxx_hal.h>
 
 #if HAS_LSE
